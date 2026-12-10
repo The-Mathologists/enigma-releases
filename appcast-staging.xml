@@ -6,6 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/The-Mathologists/enigma-releases</link>
     <language>en</language>
     <item>
+      <title>Version 0.3.1</title>
+      <pubDate>Thu, 10 Dec 2026 04:01:03 GMT</pubDate>
+      <sparkle:version>214</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.3.1/EnigmaStaging-0.3.1.zip" length="6339414" type="application/octet-stream" sparkle:edSignature="eb8ocB+m6X71ByBi0wlrowM8w8yv/x6FbOGWwRLDkBZjVQ+yNavc5ovDJxITRcx3/Jx8cVKh3h5mlRoaqdeXBw=="/>
+    </item>
+    <item>
       <title>Version 0.3.0</title>
       <pubDate>Thu, 10 Dec 2026 03:20:46 GMT</pubDate>
       <sparkle:version>213</sparkle:version>
@@ -47,6 +55,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fGoJzGCoKodwgF5FHqc/i3VrGhqffBnXesOmRskUWkoLq7SHU6U7wkt7qbSXoSu3DIrOZvTRLjz6FDWKRdA5AQ==
-length: 3561
+edSignature: WWCOmzoHhGN2s+SiKNPwj/SXHT8iASXwyOZ0OlsfLCCKbbKoGgg1PCD0KoVHXgCXeF3sneqR5Hk7dSwsEzNsDA==
+length: 4154
 -->
