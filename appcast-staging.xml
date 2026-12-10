@@ -1,16 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Enigma Staging</title>
     <link>https://github.com/The-Mathologists/enigma-releases</link>
     <language>en</language>
+    <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Thu, 10 Dec 2026 03:20:46 GMT</pubDate>
+      <sparkle:version>213</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.3.0/EnigmaStaging-0.3.0.zip" length="6339416" type="application/octet-stream" sparkle:edSignature="OAnQvk18wamQFUw1RmdtrD/oEr7a93+0MifoXvKbjLnBnmrplCXRCHhjQioABKxA1qsBTiwRQUaMsof9UG8ICQ=="></enclosure>
+    </item>
     <item>
       <title>Version 0.2.0</title>
       <pubDate>Tue, 01 Dec 2026 06:30:03 GMT</pubDate>
       <sparkle:version>190</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.2.0/EnigmaStaging-0.2.0.zip" length="6297227" type="application/octet-stream" sparkle:edSignature="TjMEgWArX2kj6KHBBRwFe0Xi79F9H9q8772OgAyBnMXNI5FcI/iKDWym6Wm9v7qrZSQ7r0XFaAg2++MO5fbgAw=="/>
+      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.2.0/EnigmaStaging-0.2.0.zip" length="6297227" type="application/octet-stream" sparkle:edSignature="TjMEgWArX2kj6KHBBRwFe0Xi79F9H9q8772OgAyBnMXNI5FcI/iKDWym6Wm9v7qrZSQ7r0XFaAg2++MO5fbgAw=="></enclosure>
     </item>
     <item>
       <title>Version 0.1.2</title>
@@ -18,7 +27,7 @@
       <sparkle:version>123</sparkle:version>
       <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.1.2/EnigmaStaging-0.1.2.zip" length="4826471" type="application/octet-stream" sparkle:edSignature="2UebfwW5KJTHgJ/xjhFy5AM5OpZ4CSajuefFRhdpeZmJk8X6h2EGr+VcHqfiCcd7lw3m9AOwByGtEKFPqmNVAg=="/>
+      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.1.2/EnigmaStaging-0.1.2.zip" length="4826471" type="application/octet-stream" sparkle:edSignature="2UebfwW5KJTHgJ/xjhFy5AM5OpZ4CSajuefFRhdpeZmJk8X6h2EGr+VcHqfiCcd7lw3m9AOwByGtEKFPqmNVAg=="></enclosure>
     </item>
     <item>
       <title>Version 0.1.1</title>
@@ -26,7 +35,7 @@
       <sparkle:version>122</sparkle:version>
       <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.1.1/EnigmaStaging-0.1.1.zip" length="4819579" type="application/octet-stream" sparkle:edSignature="WhXIsKHTF2FMRiszffTOT4KILQ+MaePfrPzWqr+Ch/HzwX9pANvjwyEqh6s+VbbDutO7UYjyqwO7xhsZ0edIBA=="/>
+      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.1.1/EnigmaStaging-0.1.1.zip" length="4819579" type="application/octet-stream" sparkle:edSignature="WhXIsKHTF2FMRiszffTOT4KILQ+MaePfrPzWqr+Ch/HzwX9pANvjwyEqh6s+VbbDutO7UYjyqwO7xhsZ0edIBA=="></enclosure>
     </item>
     <item>
       <title>Version 0.1.0</title>
@@ -34,7 +43,10 @@
       <sparkle:version>119</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.1.0/EnigmaStaging-0.1.0.zip" length="4812826" type="application/octet-stream" sparkle:edSignature="0sa+AZK1knFrpnufu3m3rDLLLHUC0KoNKReoFe+bSZy5w3ksnsO9nnytjPPzYQF4gw9V6fIVIV3Nm7RkowuBBQ=="/>
+      <enclosure url="https://github.com/The-Mathologists/enigma-releases/releases/download/staging-v0.1.0/EnigmaStaging-0.1.0.zip" length="4812826" type="application/octet-stream" sparkle:edSignature="0sa+AZK1knFrpnufu3m3rDLLLHUC0KoNKReoFe+bSZy5w3ksnsO9nnytjPPzYQF4gw9V6fIVIV3Nm7RkowuBBQ=="></enclosure>
     </item>
   </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: fGoJzGCoKodwgF5FHqc/i3VrGhqffBnXesOmRskUWkoLq7SHU6U7wkt7qbSXoSu3DIrOZvTRLjz6FDWKRdA5AQ==
+length: 3561
+-->
